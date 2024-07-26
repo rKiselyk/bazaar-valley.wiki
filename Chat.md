@@ -1,0 +1,1 @@
+this page dedicated to chat functionality between client and shop
