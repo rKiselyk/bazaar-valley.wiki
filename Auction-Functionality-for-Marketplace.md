@@ -7,9 +7,6 @@ This section of the wiki describes the addition of an auction feature to our exi
 - **Real-time Communication**: gRPC for streaming bid updates in real-time to connected clients.
 
 # Auction Workflow
-Detail each step of the auction process:
-
-### Item Listing: 
 - Sellers list an item for auction, specifying the starting bid and the duration of the auction.\
 - Bid Placement: Buyers place bids in real-time. Each bid must be higher than the previous one.\
 - Auction Close: At the end of the auction period, the system finalizes the highest bid as the winner.\
