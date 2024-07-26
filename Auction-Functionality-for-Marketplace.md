@@ -7,10 +7,10 @@ This section of the wiki describes the addition of an auction feature to our exi
 - **Real-time Communication**: gRPC for streaming bid updates in real-time to connected clients.
 
 # Auction Workflow
-- Sellers list an item for auction, specifying the starting bid and the duration of the auction.\
-- Bid Placement: Buyers place bids in real-time. Each bid must be higher than the previous one.\
-- Auction Close: At the end of the auction period, the system finalizes the highest bid as the winner.\
-- Notification: Both the winner and the seller receive notifications about the auction outcome.\
+1. Sellers list an item for auction, specifying the starting bid and the duration of the auction.\
+2. Bid Placement: Buyers place bids in real-time. Each bid must be higher than the previous one.\
+3. Auction Close: At the end of the auction period, the system finalizes the highest bid as the winner.\
+4 Notification: Both the winner and the seller receive notifications about the auction outcome.\
 
 # Test Cases
 Provide examples of test cases to ensure functionality:
